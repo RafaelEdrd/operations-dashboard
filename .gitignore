@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.sqlite
+*.sqlite3
+*.db
+.env
+node_modules/
+frontend/dist/
+
+# Configuration may contain credentials
+.env.*
+!.env.example

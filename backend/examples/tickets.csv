@@ -1,0 +1,4 @@
+id,opened_at,first_response_at,resolved_at,due_at,status,queue,assignee
+TKT-NEW-01,2026-11-19T09:00:00+00:00,2026-11-19T09:25:00+00:00,2026-11-20T11:00:00+00:00,2026-11-19T12:00:00+00:00,resolved,support,team-b
+TKT-NEW-02,2026-11-20T12:00:00+00:00,,,2026-11-20T16:00:00+00:00,open,commercial,
+TKT-NEW-03,2026-11-21T10:00:00+00:00,2026-11-21T13:00:00+00:00,,2026-11-21T12:00:00+00:00,open,billing,team-c
