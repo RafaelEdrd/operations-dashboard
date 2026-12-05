@@ -13,3 +13,4 @@ frontend/dist/
 # Configuration may contain credentials
 .env.*
 !.env.example
+*.tsbuildinfo
