@@ -1,5 +1,7 @@
 ﻿# Operations Dashboard
 
+[![CI](https://github.com/RafaelEdrd/operations-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/RafaelEdrd/operations-dashboard/actions/workflows/ci.yml)
+
 Operational analytics dashboard built with React, TypeScript, FastAPI and SQLite.
 
 The application turns service-ticket records into measurable operational indicators, with explicit metric definitions, CSV ingestion controls, historical snapshots and data-lineage information.
